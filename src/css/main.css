@@ -211,6 +211,11 @@ h2 {
   font-weight: 550;
 }
 
+h3 {
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
 /* Paragraphs - left aligned */
 p {
   text-align: left;
