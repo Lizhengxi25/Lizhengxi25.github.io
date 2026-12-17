@@ -29,14 +29,14 @@ layout: base.njk
         </div>
         <div class="bio">
             <p>
-                I am currently an undergraduate student at <a href="https://mbzuai.ac.ae/">MBZUAI</a>, class of 2029. Before joining MBZUAI, I graduated from <a href="https://www.beijing101.com/">Beijing 101 High School</a> with an International Baccalaureate Diploma Programme.
+                I am currently an undergraduate student at <a href="https://mbzuai.ac.ae/">MBZUAI</a>, class of 2029. It is my great honor to work in Professor <a href="https://cs.mcgill.ca/~xueliu/site/intro.html">Xue Liu</a>'s research group. Before joining MBZUAI, I graduated from <a href="https://www.beijing101.com/">Beijing 101 High School</a> with an International Baccalaureate Diploma Programme.
 
                 Throughout my academic journey, I have been driven by a core philosophy: <b>correct and refine intuitions using theory and experiment</b>.
-                I am now particularly interested in <b>efficient reasoning in large language models (LLM)</b> and <b>data synthesis for LLM agent training</b>, with an aspiration to make meaningful research contributions to the fields.
+                I am now particularly interested in <b>evaluation of LLMs / LLM agents</b and <b>efficient reasoning in large language models (LLM)</b> and  with an aspiration to make meaningful research contributions to the fields.
 
                 During my high school years, with a background in mathematics, physics, and computer science, I have investigated the dynamics of ball motion.
 
-                I remain open to exploring a broad range of research topics, including but not limited to security and alignment, multi-agent systems, and computer vision. Besides, I have been a fan of history and literature from a young age and enjoy reading them.
+                I remain open to exploring a broad range of research topics, including but not limited to evaluation of LLM agents, multi-agent systems, reinforcement learning, etc. Besides, I have been a fan of history and literature from a young age and enjoy reading them.
                 
             </p>
         </div>
