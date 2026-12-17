@@ -17,6 +17,13 @@ In ICLR 2027.
 - Showed that satisfying all constraints simultaneously is the real bottleneck for LLM agents: eight frontier agents meet $70\%$ to $86\%$ of individual constraints, yet fully complete only $13\%$ to $41\%$ of tasks
 - Traced the sources of this bottleneck: agents most often miss constraints on how a task should be done; and stronger agents gain more from skills than weaker agents ($+19.2$ vs. $+5.8$ points)
 
+<a href="https://arxiv.org/abs/2610.14918">Read paper →</a>
+
+
+    <!-- Uncomment if you have a code link -->
+    <!-- | <a href="https://github.com/yourusername/pingpong-ia" target="_blank" rel="noopener noreferrer">GitHub →</a> -->
+
+
 ### Research on LLM Reasoning Traces Reusing
 
 **Zhengxi Li***, Fuyuan Lyu*, Qiyuan Zhang, Ye Yuan, Haolun Wu, Xue Liu.
