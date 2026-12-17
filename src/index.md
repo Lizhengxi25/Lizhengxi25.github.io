@@ -24,6 +24,7 @@ layout: base.njk
         <p class="affiliation"><a href="https://mbzuai.ac.ae/">MBZUAI</a></p>
         <p class="affiliation">Masdar City, Abu Dhabi, United Arab Emirates<p>
         <div class="contact-links">
+            <a href="https://scholar.google.com/citations?user=OU1p6p0AAAAJ&hl=en">Google Scholar</a>
             <a href="https://github.com/Lizhengxi25">GitHub</a>
             <a href="/cv.pdf">CV</a>
         </div>
