@@ -7,7 +7,7 @@ layout: base.njk
 
 $\text{*}$ denotes equal contribution.
 
-### Research on Evaluating LLM Agents through Data Synthesis
+### SkillForgeBench: Evaluating Agent Reliability Grounded in Agent Skill Specifications
 
 **Zhengxi Li***, Junyi Zhou*, Qiyuan Zhang, Chuhan Wu, Fuyuan Lyu, Le Tian, Xiao Zhou, Xue Liu, Chen Ma, Yufei Wang
 
@@ -24,7 +24,7 @@ In ICLR 2027.
     <!-- | <a href="https://github.com/yourusername/pingpong-ia" target="_blank" rel="noopener noreferrer">GitHub →</a> -->
 
 
-### Research on LLM Reasoning Traces Reusing
+### Towards Reasoning Reuse: A New Paradigm in Model Collaboration
 
 **Zhengxi Li***, Fuyuan Lyu*, Qiyuan Zhang, Ye Yuan, Haolun Wu, Xue Liu.
 
